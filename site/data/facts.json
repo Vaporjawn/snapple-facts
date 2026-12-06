@@ -166,7 +166,7 @@
   { "number": 159, "fact": "The first TV show to ever be put into reruns was \"The Lone Ranger.\"" },
   {
     "number": 160,
-    "fact": "One alternate title that had been considered for NBC's hit \"Friends\" was \"Insomnia Caf�.\""
+    "fact": "One alternate title that had been considered for NBC's hit \"Friends\" was \"Insomnia Café.\""
   },
   { "number": 161, "fact": "The first TV network kids show in the U.S. was \"Captain Kangaroo.\"" },
   { "number": 162, "fact": "The temperature of the sun can reach up to 15 million degrees Fahrenheit." },
@@ -514,7 +514,7 @@
   { "number": 456, "fact": "About 85% of the world's population is right-handed." },
   { "number": 457, "fact": "The first traffic light was in use in London in 1868, before the advent of cars." },
   { "number": 458, "fact": "Fresh cranberries can be bounced like a rubber ball." },
-  { "number": 459, "fact": "A group of a dozen or more cows is called a �flink.�" },
+  { "number": 459, "fact": "A group of a dozen or more cows is called a \"flink.\"" },
   { "number": 460, "fact": "Astronauts actually get taller when in space." },
   { "number": 461, "fact": "A fifteen-year-old boy invented earmuffs in 1873." },
   { "number": 462, "fact": "There is a ranch in Texas that is bigger than the entire state of Rhode Island." },
@@ -523,7 +523,6 @@
   { "number": 465, "fact": "The great white shark can go up to three months between meals." },
   { "number": 466, "fact": "During the Boston Tea Party, 342 chests of tea were thrown into the harbor." },
   { "number": 467, "fact": "Pluto takes 248 years to orbit the sun once." },
-  { "number": 468, "fact": "Camels have three eyelids." },
   { "number": 469, "fact": "454 U.S. dollar bills weigh exactly one pound." },
   { "number": 470, "fact": "Dairy cows drink up to 50 gallons of water per day." },
   { "number": 471, "fact": "The most common name for a pet goldfish is 'Jaws.'" },
@@ -787,7 +786,6 @@
   { "number": 837, "fact": "The most widely eaten fruit in America is the banana." },
   { "number": 838, "fact": "Cranberries are sorted for ripeness by bouncing them." },
   { "number": 839, "fact": "A cucumber consists of 96% water." },
-  { "number": 840, "fact": "The only food that does not spoil is honey." },
   { "number": 841, "fact": "The most popular ice cream flavor is vanilla." },
   { "number": 842, "fact": "Vanilla is used to make chocolate." },
   { "number": 843, "fact": "Bamboo (the world's tallest grass) can grow up to 90 cm in a day." },
@@ -1046,7 +1044,6 @@
     "number": 981,
     "fact": "President Chester A. Arthur owned 80 pairs of pants, which he changed several times per day."
   },
-  { "number": 982, "fact": "Cows do not have upper front teeth." },
   {
     "number": 983,
     "fact": "Between 1979 and 1999, the planet Neptune was farther from the Sun than Pluto. This won't happen again until 2227."
@@ -1072,13 +1069,13 @@
   { "number": 993, "fact": "Powerful earthquakes can make the Earth spin faster." },
   { "number": 994, "fact": "Baby bunnies are called kittens." },
   { "number": 995, "fact": "A group of flamingos is called a flamboyance." },
-  { "number": 996, "fact": "Sea otters hold each other�s paws while sleeping so they don�t drift apart." },
+  { "number": 996, "fact": "Sea otters hold each other's paws while sleeping so they don't drift apart." },
   { "number": 997, "fact": "Gentoo penguins propose to their life mates with a pebble." },
   {
     "number": 998,
-    "fact": "Male pups will intentionally let female pups �win� when they play-fight so they can get to know them better."
+    "fact": "Male pups will intentionally let female pups \"win\" when they play-fight so they can get to know them better."
   },
-  { "number": 999, "fact": "A cat�s nose is ridged with a unique pattern, just like a human fingerprint." },
+  { "number": 999, "fact": "A cat's nose is ridged with a unique pattern, just like a human fingerprint." },
   { "number": 1000, "fact": "A group of porcupines is called a prickle." },
   { "number": 1001, "fact": "99% of our solar system's mass is the sun." },
   { "number": 1002, "fact": "More energy from the sun hits Earth every hour than the planet uses in a year." },
@@ -1108,7 +1105,7 @@
   },
   {
     "number": 1018,
-    "fact": "At latitude 60� south, it is possible to sail clear around the world without touching land."
+    "fact": "At latitude 60° south, it is possible to sail clear around the world without touching land."
   },
   {
     "number": 1019,
@@ -1294,7 +1291,7 @@
   { "number": 1137, "fact": "Eight presidents have died while in office." },
   {
     "number": 1138,
-    "fact": "Bill Clinton was born William Jefferson Blythe III but took his stepfather�s last name when his mother remarried."
+    "fact": "Bill Clinton was born William Jefferson Blythe III but took his stepfather's last name when his mother remarried."
   },
   {
     "number": 1139,
@@ -1321,11 +1318,11 @@
     "fact": "George Washington protected his beloved horses from losing their teeth by making sure they were brushed regularly."
   },
   { "number": 1145, "fact": "John Quincy Adams regularly skinny-dipped in the Potomac River." },
-  { "number": 1146, "fact": "Calvin Coolidge was so shy he was nicknamed �Silent Cal.�" },
+  { "number": 1146, "fact": "Calvin Coolidge was so shy he was nicknamed \"Silent Cal.\"" },
   { "number": 1147, "fact": "Calvin Coolidge loved to wear a cowboy hat and ride his mechanical horse." },
   {
     "number": 1148,
-    "fact": "President Herbert Hoover invented �Hooverball� (a cross between volleyball and tennis using a medicine ball), which he played with his cabinet members."
+    "fact": "President Herbert Hoover invented \"Hooverball\" (a cross between volleyball and tennis using a medicine ball), which he played with his cabinet members."
   },
   {
     "number": 1149,
@@ -1354,7 +1351,7 @@
   },
   {
     "number": 1156,
-    "fact": "Benjamin Harrison was the first president to have electricity in the White House; however, he was so scared of getting electrocuted he�d never touch the light switches himself."
+    "fact": "Benjamin Harrison was the first president to have electricity in the White House; however, he was so scared of getting electrocuted he'd never touch the light switches himself."
   },
   { "number": 1157, "fact": "William McKinley almost always wore a red carnation on his lapel as a good-luck charm." },
   {
@@ -1363,7 +1360,7 @@
   },
   {
     "number": 1159,
-    "fact": "Jimmy Carter filed a report for a UFO sighting in 1973, calling it �the darndest thing I�ve ever seen.�"
+    "fact": "Jimmy Carter filed a report for a UFO sighting in 1973, calling it \"the darndest thing I've ever seen.\""
   },
   {
     "number": 1160,
@@ -1390,7 +1387,7 @@
   },
   {
     "number": 1168,
-    "fact": "Rutherford B. Hayes was the first president to use a phone, and his phone number was extremely easy to remember � simply �1.�"
+    "fact": "Rutherford B. Hayes was the first president to use a phone, and his phone number was extremely easy to remember - simply \"1.\""
   },
   {
     "number": 1169,
@@ -1431,7 +1428,7 @@
   { "number": 1184, "fact": "William Harrison had a billy goat at the White House." },
   {
     "number": 1185,
-    "fact": "Franklin Pierce was gifted two small \"sleeve dogs\" � he kept one and gave the other to Jefferson Davis."
+    "fact": "Franklin Pierce was gifted two small \"sleeve dogs\" - he kept one and gave the other to Jefferson Davis."
   },
   {
     "number": 1186,
@@ -1470,13 +1467,13 @@
   },
   {
     "number": 1197,
-    "fact": "Blueberry jelly beans were created for Ronald Reagan�s presidential inauguration in 1981."
+    "fact": "Blueberry jelly beans were created for Ronald Reagan's presidential inauguration in 1981."
   },
   { "number": 1198, "fact": "Dwight D. Eisenhower was the first Texas-born president." },
   { "number": 1199, "fact": "Lyndon Johnson's family all had the initials LBJ." },
   {
     "number": 1200,
-    "fact": "Thomas Jefferson was convinced that if he soaked his feet in a bucket of cold water every day, he�d never get sick."
+    "fact": "Thomas Jefferson was convinced that if he soaked his feet in a bucket of cold water every day, he'd never get sick."
   },
   {
     "number": 1201,
@@ -1517,7 +1514,7 @@
   { "number": 1222, "fact": "Venus is the only planet to rotate clockwise." },
   { "number": 1223, "fact": "Tennessee ties with Missouri as the most neighborly state, bordered by 8 states." },
   { "number": 1224, "fact": "The cotton candy machine was invented in 1897, by a dentist." },
-  { "number": 1225, "fact": "You can�t hum while plugging your nose." },
+  { "number": 1225, "fact": "You can't hum while plugging your nose." },
   { "number": 1226, "fact": "Elephants are afraid of bees." },
   { "number": 1227, "fact": "They used to offer goat carriage rides in Central Park." },
   { "number": 1228, "fact": "Chimps can develop their own fashion trends." },
@@ -1541,21 +1538,21 @@
   },
   { "number": 1241, "fact": "There are more English words beginning with the letter \"S\" than any other letter." },
   { "number": 1242, "fact": "There are more fake than real flamingos." },
-  { "number": 1243, "fact": "The word �bride� comes from an old Proto-Germanic word meaning �to cook.�" },
+  { "number": 1243, "fact": "The word \"bride\" comes from an old Proto-Germanic word meaning \"to cook.\"" },
   {
     "number": 1244,
-    "fact": "The word utopia � an ideal place � ironically comes from a Greek word meaning �no place.�"
+    "fact": "The word utopia - an ideal place - ironically comes from a Greek word meaning \"no place.\""
   },
   { "number": 1245, "fact": "Los Angeles was originally founded as El Pueblo de la Reina de Los Angeles." },
   { "number": 1246, "fact": "The woolly mammoth still roamed the earth while the pyramids were being built." },
   { "number": 1247, "fact": "Nine-banded armadillos almost always give birth to four identical quadruplets." },
-  { "number": 1248, "fact": "Jellyfish don�t have brains." },
+  { "number": 1248, "fact": "Jellyfish don't have brains." },
   { "number": 1249, "fact": "Jellyfish can clone themselves." },
   { "number": 1250, "fact": "The koala is the longest-sleeping animal, sleeping an average of 22 hours per day." },
   { "number": 1251, "fact": "Walruses are true party animals; they can go without sleep for 84 hours." },
   {
     "number": 1252,
-    "fact": "The city of Chicago was raised by over a foot during the 1850s and �60s without disrupting daily life."
+    "fact": "The city of Chicago was raised by over a foot during the 1850s and '60s without disrupting daily life."
   },
   { "number": 1253, "fact": "Red kangaroos can hop up to 44 mph." },
   { "number": 1254, "fact": "Arkansas has the only active diamond mine in the United States." },
@@ -1578,7 +1575,7 @@
   { "number": 1265, "fact": "One ounce of gold can be stretched into a thin wire measuring 50 miles." },
   { "number": 1266, "fact": "A $100,000 bill exists, but was only used by Federal Reserve Banks." },
   { "number": 1267, "fact": "10 million bricks were used to build the Empire State Building." },
-  { "number": 1268, "fact": "One quarter of all the body�s bones are in the feet." },
+  { "number": 1268, "fact": "One quarter of all the body's bones are in the feet." },
   {
     "number": 1269,
     "fact": "Lake Havasu City, AZ, has been recorded as the hottest city in the U.S. with average summer temperatures of 94.6."
@@ -1587,8 +1584,8 @@
   { "number": 1271, "fact": "One of the first sunscreens was sold in the 1910s under the name Zeozon." },
   { "number": 1272, "fact": "In the U.S., there is an official rock, paper, scissors league." },
   { "number": 1273, "fact": "The largest bill ever issued by the U.S. was a $100,000 bill in 1934." },
-  { "number": 1274, "fact": "Kickball is referred to as �soccer-baseball� in some parts of Canada." },
-  { "number": 1275, "fact": "Less than 1% of Sweden�s household waste ends up in a dump." },
+  { "number": 1274, "fact": "Kickball is referred to as \"soccer-baseball\" in some parts of Canada." },
+  { "number": 1275, "fact": "Less than 1% of Sweden's household waste ends up in a dump." },
   { "number": 1276, "fact": "Duck Duck Goose is called Duck Duck Grey Duck in Minnesota." },
   { "number": 1277, "fact": "There are more tigers owned by Americans than in the wild worldwide." },
   { "number": 1278, "fact": "Hawaiian pizza was actually created in Canada." },
@@ -1603,7 +1600,7 @@
   { "number": 1284, "fact": "The average dog can understand over 150 words." },
   { "number": 1285, "fact": "At one time, serving ice cream on cherry pie in Kansas was prohibited." },
   { "number": 1286, "fact": "Blueberries are one of the only natural foods that are truly blue in color." },
-  { "number": 1287, "fact": "Blueberries are also called �star berries.�" },
+  { "number": 1287, "fact": "Blueberries are also called \"star berries.\"" },
   { "number": 1288, "fact": "There are more varieties of blueberries than states in the U.S." },
   { "number": 1289, "fact": "Typically, blueberries become ripe after 2-5 weeks on a bush." },
   {
@@ -1615,22 +1612,22 @@
     "fact": "While blueberries grow in clusters on their bush, the individual blueberries ripen at different times."
   },
   { "number": 1292, "fact": "The first commercial batch of blueberries came from Whitesbog, New Jersey, in 1916." },
-  { "number": 1293, "fact": "The perfect blueberry should be �dusty� in color." },
+  { "number": 1293, "fact": "The perfect blueberry should be \"dusty\" in color." },
   { "number": 1294, "fact": "Maine produces more wild blueberries than anywhere else in the world." },
-  { "number": 1295, "fact": "75% of the U.S.�s tart cherries come from Michigan." },
+  { "number": 1295, "fact": "75% of the U.S.'s tart cherries come from Michigan." },
   { "number": 1296, "fact": "Traverse, MI, considers itself the Cherry Capital of the World." },
-  { "number": 1297, "fact": "Once cherries have been picked, they don�t ripen." },
+  { "number": 1297, "fact": "Once cherries have been picked, they don't ripen." },
   {
     "number": 1298,
-    "fact": "Make sure to eat a chocolate-covered cherry on January 3; it�s National Chocolate-Covered Cherry Day."
+    "fact": "Make sure to eat a chocolate-covered cherry on January 3; it's National Chocolate-Covered Cherry Day."
   },
   { "number": 1299, "fact": "On average, how many cherries are in a pound? 44." },
-  { "number": 1300, "fact": "The word �cherry� comes from the Turkish town of Cerasus." },
+  { "number": 1300, "fact": "The word \"cherry\" comes from the Turkish town of Cerasus." },
   { "number": 1301, "fact": "A cherry pie is made of about 250 cherries." },
-  { "number": 1302, "fact": "Eau Claire, Michigan, is known as �The Cherry Pit Spitting Capital of the World.�" },
+  { "number": 1302, "fact": "Eau Claire, Michigan, is known as \"The Cherry Pit Spitting Capital of the World.\"" },
   { "number": 1303, "fact": "The National Anthem of Greece has 158 verses." },
   { "number": 1304, "fact": "North Korea and Finland are technically separated by only one country." },
-  { "number": 1305, "fact": "Australia�s first police force was made up of the most well-behaved convicts." },
+  { "number": 1305, "fact": "Australia's first police force was made up of the most well-behaved convicts." },
   { "number": 1306, "fact": "Emergency phone number in Europe is 112." },
   { "number": 1307, "fact": "Canada's postal code for Santa Claus at the North Pole is H0H 0H0." },
   { "number": 1308, "fact": "Russia has a larger surface area than Pluto." },
@@ -1697,7 +1694,7 @@
   { "number": 1339, "fact": "In Texas, it is legal to kill Bigfoot if you ever find it." },
   { "number": 1340, "fact": "Elephants can smell water up to 3 miles away." },
   { "number": 1341, "fact": "A snail can grow back a new eye if it loses one." },
-  { "number": 1342, "fact": "You can tell a turtle�s gender by the noise it makes. Males grunt and females hiss." },
+  { "number": 1342, "fact": "You can tell a turtle's gender by the noise it makes. Males grunt and females hiss." },
   { "number": 1343, "fact": "French poodles actually originated in Germany." },
   {
     "number": 1344,
@@ -1705,7 +1702,7 @@
   },
   {
     "number": 1345,
-    "fact": "�Knocker uppers� were professionals paid to shoot peas at windows. They were replaced by alarm clocks."
+    "fact": "\"Knocker uppers\" were professionals paid to shoot peas at windows. They were replaced by alarm clocks."
   },
   { "number": 1346, "fact": "An average cumulus cloud weighs more than 70 adult T. rexes." },
   { "number": 1347, "fact": "Clicking your computer mouse 1,400 times burns one calorie." },
@@ -1742,17 +1739,16 @@
   },
   { "number": 1367, "fact": "Every tweet Americans send is archived by the Library of Congress." },
   { "number": 1368, "fact": "A neutron star is as dense as stuffing 50 million elephants into a thimble." },
-  { "number": 1369, "fact": "More energy from the sun hits Earth every hour than the planet uses in a year." },
   { "number": 1370, "fact": "An earthquake in 1812 caused the Mississippi River to flow backward." },
   { "number": 1371, "fact": "In 2014, the Department of Veterans Affairs was still paying a Civil War pension." },
   {
     "number": 1372,
-    "fact": "In Webster's Dictionary, the longest words without repeating letters are �uncopyrightable� and �dermatoglyphics.�"
+    "fact": "In Webster's Dictionary, the longest words without repeating letters are \"uncopyrightable\" and \"dermatoglyphics.\""
   },
-  { "number": 1373, "fact": "�Unprosperousness� is the longest word in which no letter occurs only once." },
+  { "number": 1373, "fact": "\"Unprosperousness\" is the longest word in which no letter occurs only once." },
   {
     "number": 1374,
-    "fact": "�Typewriter� and �perpetuity� are the longest words that can be typed on a single line of a QWERTY keyboard."
+    "fact": "\"Typewriter\" and \"perpetuity\" are the longest words that can be typed on a single line of a QWERTY keyboard."
   },
   { "number": 1375, "fact": "There have been three Olympic games held in countries that no longer exist." },
   { "number": 1376, "fact": "Golf is the only sport to be played on the moon." },
@@ -1763,11 +1759,10 @@
     "number": 1380,
     "fact": "The blue whale can produce the loudest sound of any animal. At 188 decibels, the noise can be detected over 800 kilometers away."
   },
-  { "number": 1381, "fact": "Dogs� sense of hearing is more than ten times more acute than a human�s." },
-  { "number": 1382, "fact": "A housefly hums in the key of F." },
+  { "number": 1381, "fact": "Dogs' sense of hearing is more than ten times more acute than a human's." },
   { "number": 1383, "fact": "Venus is the only planet in the solar system where the sun rises in the west." },
   { "number": 1384, "fact": "The state animal of Tennessee is a raccoon." },
-  { "number": 1385, "fact": "If you were to stretch out a Slinky until it�s flat, it would measure 87 feet long." },
+  { "number": 1385, "fact": "If you were to stretch out a Slinky until it's flat, it would measure 87 feet long." },
   {
     "number": 1386,
     "fact": "It's illegal in many countries to perform surgery on an octopus without anesthesia because of its intelligence."
@@ -1784,7 +1779,7 @@
     "fact": "Newborns can't cry actual tears. This normally occurs between 3 weeks and 3 months of life."
   },
   { "number": 1392, "fact": "If you could drive your car upward, you would be in space in less than an hour." },
-  { "number": 1393, "fact": "The sun is actually white, but the Earth�s atmosphere makes it appear yellow." },
+  { "number": 1393, "fact": "The sun is actually white, but the Earth's atmosphere makes it appear yellow." },
   { "number": 1394, "fact": "The Earth rotates at a speed of 1,040 MPH." },
   { "number": 1395, "fact": "Even when a snake has its eyes closed, it can still see through its eyelids." },
   {
@@ -1845,7 +1840,6 @@
   { "number": 1437, "fact": "Tooth enamel is the hardest substance in the human body." },
   { "number": 1438, "fact": "The mummy of Pharaoh Ramesses II has a passport." },
   { "number": 1439, "fact": "It is physically impossible for a pig to look at the sky." },
-  { "number": 1440, "fact": "There are more stars in the universe than grains of sand on earth." },
   { "number": 1441, "fact": "A caterpillar has more muscles than a human." },
   { "number": 1442, "fact": "A shrimp's heart is in its head." },
   { "number": 1443, "fact": "A human being could swim through the blood vessels of a blue whale." },
@@ -1895,7 +1889,7 @@
   { "number": 1469, "fact": "There is a species of jellyfish that is immortal." },
   { "number": 1470, "fact": "Of the 193 members of the United Nations, Britain has invaded 171 of them." },
   { "number": 1471, "fact": "The Apollo 11 guidance computer was no more powerful than today's pocket calculator." },
-  { "number": 1472, "fact": "�Sphenopalatine ganglioneuralgia� is the technical name for brain freeze." },
+  { "number": 1472, "fact": "\"Sphenopalatine ganglioneuralgia\" is the technical name for brain freeze." },
   { "number": 1473, "fact": "Earth is actually located inside the sun's atmosphere." },
   { "number": 1474, "fact": "The spiral shapes of sunflowers follow the Fibonacci sequence." },
   { "number": 1475, "fact": "If you drilled a hole through the earth, it would take 42 minutes to fall through it." },
@@ -1917,9 +1911,9 @@
   { "number": 1488, "fact": "Baseball is played in more than 100 countries." },
   {
     "number": 1489,
-    "fact": "�Take Me Out to the Ballgame� was written in 1908 by Jack Norworth and Albert Von Tilzer, both of whom had never been to a baseball game."
+    "fact": "\"Take Me Out to the Ballgame\" was written in 1908 by Jack Norworth and Albert Von Tilzer, both of whom had never been to a baseball game."
   },
-  { "number": 1490, "fact": "A baseball pitcher�s curveball can break up to 17 inches." },
+  { "number": 1490, "fact": "A baseball pitcher's curveball can break up to 17 inches." },
   {
     "number": 1491,
     "fact": "MLB baseballs are rubbed in Lena Blackburne Baseball Rubbing Mud, a unique mud found only near Palmyra, New Jersey."

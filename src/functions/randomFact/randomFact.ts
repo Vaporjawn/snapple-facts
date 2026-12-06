@@ -5,7 +5,7 @@ import crypto from 'crypto';
  * @param {SnappleFact[]} snappleFacts - The array of SnappleFacts to choose from.
  * @returns {SnappleFact} - A random SnappleFact.
  */
-const RandomFact = (snappleFacts: SnappleFact[]): SnappleFact => {
+const RandomFact = (snappleFacts: readonly SnappleFact[]): SnappleFact => {
   const randomIndex = crypto.randomInt(0, snappleFacts.length);
   const fact = snappleFacts[randomIndex];
   if (!fact) {

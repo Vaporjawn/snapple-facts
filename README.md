@@ -24,15 +24,17 @@ Snapple Facts
 ### Installation
 
 ```bash
-npm install snapple-facts --save-dev
+npm install snapple-facts
 ```
+
+The package works with both `require` and `import`, and ships its own TypeScript types.
 
 ### Usage in Typescript
 
 All the methods that you will need are available in this class
 
 ```typescript
-import SnappleFacts from 'snapple-facts';
+import SnappleFacts, { SnappleFact } from 'snapple-facts';
 
 const snappleFacts = new SnappleFacts();
 
@@ -45,20 +47,29 @@ console.log(randomFact);
 
 ```typescript
 snappleFacts.randomFact(): SnappleFact;
+snappleFacts.randomFacts(count: number): SnappleFact[];
 snappleFacts.getFacts(): SnappleFact[];
 snappleFacts.listFacts(): string[];
 snappleFacts.getFactByNumber(factNumber: number): SnappleFact | undefined;
+snappleFacts.searchFacts(query: string, options?: { limit?: number }): SnappleFact[];
 ```
+
+- `getFacts()` returns a new array each call; the facts inside it are frozen, so they cannot be changed.
+- `getFactByNumber(n)` matches on the fact's `number`. Fact numbers have gaps, so a number no fact has returns `undefined`. A value that is not a positive integer throws `Invalid number`.
+- `randomFacts(count)` returns `count` different facts. It throws `Invalid count` for a non-positive-integer count and `Not enough facts` when `count` is more than the number of facts.
+- `searchFacts(query, { limit })` is a case-insensitive text match (or an exact fact number), the same as the website's search. An empty query returns every fact. `limit` must be a positive integer.
 
 ### Functional Usage
 
 ```typescript
-import { RandomFact, GetFacts, ListFacts, GetFactByNumber } from 'snapple-facts';
+import { randomFact, randomFacts, getFacts, listFacts, getFactByNumber, searchFacts, SnappleFact } from 'snapple-facts';
 
-const randomFact: SnappleFact = RandomFact();
-const facts: SnappleFact[] = GetFacts();
-const factList: string[] = ListFacts();
-const factByNumber: SnappleFact | undefined = GetFactByNumber(1);
+const oneFact: SnappleFact = randomFact();
+const threeFacts: SnappleFact[] = randomFacts(3);
+const facts: SnappleFact[] = getFacts();
+const factList: string[] = listFacts();
+const factByNumber: SnappleFact | undefined = getFactByNumber(1);
+const matches: SnappleFact[] = searchFacts('goldfish', { limit: 5 });
 ```
 
 ## Technologies
@@ -87,12 +98,6 @@ npm install
 
 ```bash
 npm start
-```
-
-or
-
-```bash
-npm run dev
 ```
 
 ### Testing

@@ -1,4 +1,4 @@
 export interface SnappleFact {
-  fact: string;
-  number: number;
+  readonly fact: string;
+  readonly number: number;
 }

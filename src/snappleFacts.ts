@@ -1,6 +1,7 @@
+import FreezeFacts from './functions/freezeFacts/freezeFacts';
 import { SnappleFact } from './interfaces/snappleFact';
 
-const snappleFacts: SnappleFact[] = [
+const rawSnappleFacts: SnappleFact[] = [
   {
     number: 1,
     fact: 'A goldfish\'s attention span is three seconds.',
@@ -639,7 +640,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 160,
-    fact: 'One alternate title that had been considered for NBC\'s hit "Friends" was "Insomnia Caf�."',
+    fact: 'One alternate title that had been considered for NBC\'s hit "Friends" was "Insomnia Café."',
   },
   {
     number: 161,
@@ -1835,7 +1836,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 459,
-    fact: 'A group of a dozen or more cows is called a �flink.�',
+    fact: 'A group of a dozen or more cows is called a "flink."',
   },
   {
     number: 460,
@@ -1868,10 +1869,6 @@ const snappleFacts: SnappleFact[] = [
   {
     number: 467,
     fact: 'Pluto takes 248 years to orbit the sun once.',
-  },
-  {
-    number: 468,
-    fact: 'Camels have three eyelids.',
   },
   {
     number: 469,
@@ -2710,10 +2707,6 @@ const snappleFacts: SnappleFact[] = [
     fact: 'A cucumber consists of 96% water.',
   },
   {
-    number: 840,
-    fact: 'The only food that does not spoil is honey.',
-  },
-  {
     number: 841,
     fact: 'The most popular ice cream flavor is vanilla.',
   },
@@ -3278,10 +3271,6 @@ const snappleFacts: SnappleFact[] = [
     fact: 'President Chester A. Arthur owned 80 pairs of pants, which he changed several times per day.',
   },
   {
-    number: 982,
-    fact: 'Cows do not have upper front teeth.',
-  },
-  {
     number: 983,
     fact: 'Between 1979 and 1999, the planet Neptune was farther from the Sun than Pluto. This won\'t happen again until 2227.',
   },
@@ -3335,7 +3324,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 996,
-    fact: 'Sea otters hold each other�s paws while sleeping so they don�t drift apart.',
+    fact: 'Sea otters hold each other\'s paws while sleeping so they don\'t drift apart.',
   },
   {
     number: 997,
@@ -3343,11 +3332,11 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 998,
-    fact: 'Male pups will intentionally let female pups �win� when they play-fight so they can get to know them better.',
+    fact: 'Male pups will intentionally let female pups "win" when they play-fight so they can get to know them better.',
   },
   {
     number: 999,
-    fact: 'A cat�s nose is ridged with a unique pattern, just like a human fingerprint.',
+    fact: 'A cat\'s nose is ridged with a unique pattern, just like a human fingerprint.',
   },
   {
     number: 1000,
@@ -3423,7 +3412,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1018,
-    fact: 'At latitude 60� south, it is possible to sail clear around the world without touching land.',
+    fact: 'At latitude 60° south, it is possible to sail clear around the world without touching land.',
   },
   {
     number: 1019,
@@ -3783,7 +3772,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1138,
-    fact: 'Bill Clinton was born William Jefferson Blythe III but took his stepfather�s last name when his mother remarried.',
+    fact: 'Bill Clinton was born William Jefferson Blythe III but took his stepfather\'s last name when his mother remarried.',
   },
   {
     number: 1139,
@@ -3815,7 +3804,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1146,
-    fact: 'Calvin Coolidge was so shy he was nicknamed �Silent Cal.�',
+    fact: 'Calvin Coolidge was so shy he was nicknamed "Silent Cal."',
   },
   {
     number: 1147,
@@ -3823,7 +3812,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1148,
-    fact: 'President Herbert Hoover invented �Hooverball� (a cross between volleyball and tennis using a medicine ball), which he played with his cabinet members.',
+    fact: 'President Herbert Hoover invented "Hooverball" (a cross between volleyball and tennis using a medicine ball), which he played with his cabinet members.',
   },
   {
     number: 1149,
@@ -3855,7 +3844,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1156,
-    fact: 'Benjamin Harrison was the first president to have electricity in the White House; however, he was so scared of getting electrocuted he�d never touch the light switches himself.',
+    fact: 'Benjamin Harrison was the first president to have electricity in the White House; however, he was so scared of getting electrocuted he\'d never touch the light switches himself.',
   },
   {
     number: 1157,
@@ -3867,7 +3856,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1159,
-    fact: 'Jimmy Carter filed a report for a UFO sighting in 1973, calling it �the darndest thing I�ve ever seen.�',
+    fact: 'Jimmy Carter filed a report for a UFO sighting in 1973, calling it "the darndest thing I\'ve ever seen."',
   },
   {
     number: 1160,
@@ -3903,7 +3892,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1168,
-    fact: 'Rutherford B. Hayes was the first president to use a phone, and his phone number was extremely easy to remember � simply �1.�',
+    fact: 'Rutherford B. Hayes was the first president to use a phone, and his phone number was extremely easy to remember - simply "1."',
   },
   {
     number: 1169,
@@ -3971,7 +3960,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1185,
-    fact: 'Franklin Pierce was gifted two small "sleeve dogs" � he kept one and gave the other to Jefferson Davis.',
+    fact: 'Franklin Pierce was gifted two small "sleeve dogs" - he kept one and gave the other to Jefferson Davis.',
   },
   {
     number: 1186,
@@ -4019,7 +4008,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1197,
-    fact: 'Blueberry jelly beans were created for Ronald Reagan�s presidential inauguration in 1981.',
+    fact: 'Blueberry jelly beans were created for Ronald Reagan\'s presidential inauguration in 1981.',
   },
   {
     number: 1198,
@@ -4031,7 +4020,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1200,
-    fact: 'Thomas Jefferson was convinced that if he soaked his feet in a bucket of cold water every day, he�d never get sick.',
+    fact: 'Thomas Jefferson was convinced that if he soaked his feet in a bucket of cold water every day, he\'d never get sick.',
   },
   {
     number: 1201,
@@ -4131,7 +4120,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1225,
-    fact: 'You can�t hum while plugging your nose.',
+    fact: 'You can\'t hum while plugging your nose.',
   },
   {
     number: 1226,
@@ -4203,11 +4192,11 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1243,
-    fact: 'The word �bride� comes from an old Proto-Germanic word meaning �to cook.�',
+    fact: 'The word "bride" comes from an old Proto-Germanic word meaning "to cook."',
   },
   {
     number: 1244,
-    fact: 'The word utopia � an ideal place � ironically comes from a Greek word meaning �no place.�',
+    fact: 'The word utopia - an ideal place - ironically comes from a Greek word meaning "no place."',
   },
   {
     number: 1245,
@@ -4223,7 +4212,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1248,
-    fact: 'Jellyfish don�t have brains.',
+    fact: 'Jellyfish don\'t have brains.',
   },
   {
     number: 1249,
@@ -4239,7 +4228,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1252,
-    fact: 'The city of Chicago was raised by over a foot during the 1850s and �60s without disrupting daily life.',
+    fact: 'The city of Chicago was raised by over a foot during the 1850s and \'60s without disrupting daily life.',
   },
   {
     number: 1253,
@@ -4303,7 +4292,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1268,
-    fact: 'One quarter of all the body�s bones are in the feet.',
+    fact: 'One quarter of all the body\'s bones are in the feet.',
   },
   {
     number: 1269,
@@ -4327,11 +4316,11 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1274,
-    fact: 'Kickball is referred to as �soccer-baseball� in some parts of Canada.',
+    fact: 'Kickball is referred to as "soccer-baseball" in some parts of Canada.',
   },
   {
     number: 1275,
-    fact: 'Less than 1% of Sweden�s household waste ends up in a dump.',
+    fact: 'Less than 1% of Sweden\'s household waste ends up in a dump.',
   },
   {
     number: 1276,
@@ -4379,7 +4368,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1287,
-    fact: 'Blueberries are also called �star berries.�',
+    fact: 'Blueberries are also called "star berries."',
   },
   {
     number: 1288,
@@ -4403,7 +4392,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1293,
-    fact: 'The perfect blueberry should be �dusty� in color.',
+    fact: 'The perfect blueberry should be "dusty" in color.',
   },
   {
     number: 1294,
@@ -4411,7 +4400,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1295,
-    fact: '75% of the U.S.�s tart cherries come from Michigan.',
+    fact: '75% of the U.S.\'s tart cherries come from Michigan.',
   },
   {
     number: 1296,
@@ -4419,11 +4408,11 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1297,
-    fact: 'Once cherries have been picked, they don�t ripen.',
+    fact: 'Once cherries have been picked, they don\'t ripen.',
   },
   {
     number: 1298,
-    fact: 'Make sure to eat a chocolate-covered cherry on January 3; it�s National Chocolate-Covered Cherry Day.',
+    fact: 'Make sure to eat a chocolate-covered cherry on January 3; it\'s National Chocolate-Covered Cherry Day.',
   },
   {
     number: 1299,
@@ -4431,7 +4420,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1300,
-    fact: 'The word �cherry� comes from the Turkish town of Cerasus.',
+    fact: 'The word "cherry" comes from the Turkish town of Cerasus.',
   },
   {
     number: 1301,
@@ -4439,7 +4428,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1302,
-    fact: 'Eau Claire, Michigan, is known as �The Cherry Pit Spitting Capital of the World.�',
+    fact: 'Eau Claire, Michigan, is known as "The Cherry Pit Spitting Capital of the World."',
   },
   {
     number: 1303,
@@ -4451,7 +4440,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1305,
-    fact: 'Australia�s first police force was made up of the most well-behaved convicts.',
+    fact: 'Australia\'s first police force was made up of the most well-behaved convicts.',
   },
   {
     number: 1306,
@@ -4599,7 +4588,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1342,
-    fact: 'You can tell a turtle�s gender by the noise it makes. Males grunt and females hiss.',
+    fact: 'You can tell a turtle\'s gender by the noise it makes. Males grunt and females hiss.',
   },
   {
     number: 1343,
@@ -4611,7 +4600,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1345,
-    fact: '�Knocker uppers� were professionals paid to shoot peas at windows. They were replaced by alarm clocks.',
+    fact: '"Knocker uppers" were professionals paid to shoot peas at windows. They were replaced by alarm clocks.',
   },
   {
     number: 1346,
@@ -4706,10 +4695,6 @@ const snappleFacts: SnappleFact[] = [
     fact: 'A neutron star is as dense as stuffing 50 million elephants into a thimble.',
   },
   {
-    number: 1369,
-    fact: 'More energy from the sun hits Earth every hour than the planet uses in a year.',
-  },
-  {
     number: 1370,
     fact: 'An earthquake in 1812 caused the Mississippi River to flow backward.',
   },
@@ -4719,15 +4704,15 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1372,
-    fact: 'In Webster\'s Dictionary, the longest words without repeating letters are �uncopyrightable� and �dermatoglyphics.�',
+    fact: 'In Webster\'s Dictionary, the longest words without repeating letters are "uncopyrightable" and "dermatoglyphics."',
   },
   {
     number: 1373,
-    fact: '�Unprosperousness� is the longest word in which no letter occurs only once.',
+    fact: '"Unprosperousness" is the longest word in which no letter occurs only once.',
   },
   {
     number: 1374,
-    fact: '�Typewriter� and �perpetuity� are the longest words that can be typed on a single line of a QWERTY keyboard.',
+    fact: '"Typewriter" and "perpetuity" are the longest words that can be typed on a single line of a QWERTY keyboard.',
   },
   {
     number: 1375,
@@ -4755,11 +4740,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1381,
-    fact: 'Dogs� sense of hearing is more than ten times more acute than a human�s.',
-  },
-  {
-    number: 1382,
-    fact: 'A housefly hums in the key of F.',
+    fact: 'Dogs\' sense of hearing is more than ten times more acute than a human\'s.',
   },
   {
     number: 1383,
@@ -4771,7 +4752,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1385,
-    fact: 'If you were to stretch out a Slinky until it�s flat, it would measure 87 feet long.',
+    fact: 'If you were to stretch out a Slinky until it\'s flat, it would measure 87 feet long.',
   },
   {
     number: 1386,
@@ -4803,7 +4784,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1393,
-    fact: 'The sun is actually white, but the Earth�s atmosphere makes it appear yellow.',
+    fact: 'The sun is actually white, but the Earth\'s atmosphere makes it appear yellow.',
   },
   {
     number: 1394,
@@ -4986,10 +4967,6 @@ const snappleFacts: SnappleFact[] = [
     fact: 'It is physically impossible for a pig to look at the sky.',
   },
   {
-    number: 1440,
-    fact: 'There are more stars in the universe than grains of sand on earth.',
-  },
-  {
     number: 1441,
     fact: 'A caterpillar has more muscles than a human.',
   },
@@ -5115,7 +5092,7 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1472,
-    fact: '�Sphenopalatine ganglioneuralgia� is the technical name for brain freeze.',
+    fact: '"Sphenopalatine ganglioneuralgia" is the technical name for brain freeze.',
   },
   {
     number: 1473,
@@ -5183,11 +5160,11 @@ const snappleFacts: SnappleFact[] = [
   },
   {
     number: 1489,
-    fact: '�Take Me Out to the Ballgame� was written in 1908 by Jack Norworth and Albert Von Tilzer, both of whom had never been to a baseball game.',
+    fact: '"Take Me Out to the Ballgame" was written in 1908 by Jack Norworth and Albert Von Tilzer, both of whom had never been to a baseball game.',
   },
   {
     number: 1490,
-    fact: 'A baseball pitcher�s curveball can break up to 17 inches.',
+    fact: 'A baseball pitcher\'s curveball can break up to 17 inches.',
   },
   {
     number: 1491,
@@ -5246,5 +5223,7 @@ const snappleFacts: SnappleFact[] = [
     fact: 'The longest MLB game went 26 innings.',
   },
 ];
+
+const snappleFacts: readonly SnappleFact[] = FreezeFacts(rawSnappleFacts);
 
 export default snappleFacts;
