@@ -28,3 +28,9 @@ yarn-error.log*
 # Optional eslint cache
 .eslintcache
 **/node_modules
+
+# build output
+/dist
+src/**/*.js
+src/**/*.js.map
+src/**/*.d.ts
